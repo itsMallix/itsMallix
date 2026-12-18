@@ -22,5 +22,3 @@
 <p align="left">
   <img width="100%" src="https://itsmallix-readyou.vercel.app/api/footer?seed=99c1f1&amp;v=ts&amp;text=Terimakasih%20Sudah%20Mampir%20%F0%9F%98%B9&amp;mode=dark" alt="Terimakasih Sudah Mampir 😹" />
 </p>
-
-<p align="left"><img src="https://komarev.com/ghpvc/?username=itsMallix&label=Profile%20views&color=9dcaff&style=for-the-badge" alt="Profile views" /></p>
